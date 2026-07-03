@@ -1,0 +1,70 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#111827;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:380px;
+    background:#1f2937;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+h1{
+    text-align:center;
+}
+
+.resultado{
+    display:flex;
+    margin:20px 0;
+}
+
+#senha{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px 0 0 8px;
+    font-size:18px;
+}
+
+#copiar{
+    border:none;
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    cursor:pointer;
+    border-radius:0 8px 8px 0;
+}
+
+.opcoes{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin:20px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#10b981;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+input[type=range]{
+    width:100%;
+}
